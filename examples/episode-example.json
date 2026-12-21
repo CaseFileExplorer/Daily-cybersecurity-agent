@@ -1,0 +1,28 @@
+{
+  "topic": "Mirai botnet and the 2016 Dyn attack",
+  "title": "100,000 Hacked Cameras Took Down Twitter, Netflix and Reddit",
+  "description": "On October 21, 2016, some of the biggest websites in the world went dark for millions of people. The weapon was a botnet called Mirai, built from cheap cameras and video recorders that still used their factory passwords.\n\nHere is how it worked, who built it, and the one setting that keeps your own devices out of the next one.",
+  "tags": ["Mirai", "botnet", "Dyn attack", "DDoS", "IoT security", "cybersecurity"],
+  "hook_keywords": ["down", "cameras", "passwords", "Mirai"],
+  "thumbnail": {"top": "100,000 cameras", "highlight": "broke the internet", "small": "21.10.2016"},
+  "scenes": [
+    {"kind": "date", "heading": "Friday morning", "big": "21.10.2016", "small": "US East Coast",
+     "narration": "October 21st, 2016. People on the US East Coast woke up, and the internet was gone. Twitter, down. Netflix, down. Reddit, down."},
+    {"kind": "headline", "heading": "The target", "big": "One company nobody had heard of", "small": "Dyn ran part of the internet's phone book",
+     "narration": "The target was not Twitter or Netflix. It was Dyn, a company that ran part of the internet's phone book, called DNS. Take out the phone book, and every name in it goes dark."},
+    {"kind": "stat", "heading": "The weapon", "big": "100,000", "small": "hacked cameras and recorders",
+     "narration": "The weapon was about 100,000 hacked devices. Mostly security cameras and video recorders."},
+    {"kind": "list", "heading": "How Mirai got in", "items": ["Scan the internet for devices", "Try factory passwords", "admin / admin", "Wait for the attack order"],
+     "narration": "The malware was called Mirai. It would scan the internet for devices. Then it tried a short list of factory passwords, like admin, admin. Once inside, it would wait for the attack order."},
+    {"kind": "contrast", "heading": "The result", "left": "Nothing stolen", "right": "Internet unreachable",
+     "narration": "Nothing was stolen. But for hours, millions of people could not reach the sites they use every day."},
+    {"kind": "quote", "big": "Nothing about Mirai was clever.", "small": "Factory passwords. No updates.",
+     "narration": "Nothing about Mirai was clever. It only needed factory passwords that nobody changed, on devices that never got updates."},
+    {"kind": "question", "big": "Which device at home still has its factory password?",
+     "narration": "So, which device in your home still has its factory password? Tell me in the comments."}
+  ],
+  "sources": [
+    {"title": "Krebs on Security: Hacked Cameras, DVRs Powered Today's Massive Internet Outage", "url": "https://krebsonsecurity.com/2016/10/hacked-cameras-dvrs-powered-todays-massive-internet-outage/"},
+    {"title": "US Department of Justice: guilty pleas in Mirai cases (Dec 2017)", "url": "https://www.justice.gov/archives/opa/pr/justice-department-announces-charges-and-guilty-pleas-three-computer-crime-cases-involving"}
+  ]
+}

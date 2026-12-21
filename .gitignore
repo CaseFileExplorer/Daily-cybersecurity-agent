@@ -1,0 +1,10 @@
+# secrets: never commit these
+client_secret*.json
+token*.json
+.env
+
+# generated
+out/
+voices/
+__pycache__/
+*.pyc

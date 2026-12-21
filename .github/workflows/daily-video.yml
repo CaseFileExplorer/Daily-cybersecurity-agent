@@ -1,0 +1,84 @@
+name: Daily video
+
+on:
+  schedule:
+    - cron: "17 9 * * *"        # every day at 09:17 UTC (GitHub may start it a few minutes late)
+  workflow_dispatch:             # "Run workflow" button in the Actions tab
+    inputs:
+      dry_run:
+        description: "Make the video but do not upload it"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write                # lets the job move the used script out of queue/ and save the history
+
+concurrency:
+  group: daily-video
+  cancel-in-progress: false
+
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      PIPER_VOICE: en_US-lessac-medium   # keep in sync with config.json
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: System packages (FFmpeg, cairo) and fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libcairo2
+          mkdir -p ~/.local/share/fonts
+          cp assets/fonts/*.ttf assets/fonts/*.otf ~/.local/share/fonts/
+          fc-cache -f > /dev/null
+
+      - name: Python packages
+        run: pip install -r requirements.txt
+
+      - name: Cache the Piper voice
+        uses: actions/cache@v4
+        with:
+          path: voices
+          key: piper-${{ env.PIPER_VOICE }}
+
+      - name: Download the Piper voice (first run only)
+        run: |
+          mkdir -p voices
+          if [ ! -f "voices/$PIPER_VOICE.onnx" ]; then
+            python -m piper.download_voices "$PIPER_VOICE" --download-dir voices
+          fi
+
+      - name: Make (and upload) today's video
+        env:
+          YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            python agent/main.py --dry-run
+          else
+            python agent/main.py
+          fi
+
+      - name: Keep the files for 7 days (Actions > this run > Artifacts)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ github.run_number }}
+          path: out/
+          retention-days: 7
+          if-no-files-found: ignore
+
+      - name: Move the used script out of the queue and save the history
+        if: success() && inputs.dry_run != true
+        run: |
+          git config user.name "daily-video-bot"
+          git config user.email "daily-video-bot@users.noreply.github.com"
+          git add -A queue state
+          git diff --cached --quiet || git commit -m "Published: $(date -u +%F)"
+          git push

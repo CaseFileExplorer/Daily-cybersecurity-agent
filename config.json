@@ -1,0 +1,28 @@
+{
+  "channel": {
+    "name": "Your channel name",
+    "niche": "real cybersecurity incidents, data leaks and hacks, explained simply",
+    "audience": "curious beginners aged 18-35, no technical background needed",
+    "tone": "clear, punchy documentary narration; no hype, no fear-mongering",
+    "language": "en"
+  },
+  "video": {
+    "target_seconds": 90,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "voice": {
+    "piper_voice": "en_US-lessac-medium",
+    "length_scale": 1.0,
+    "gap_between_sentences": 0.28,
+    "gap_between_scenes": 0.55
+  },
+  "youtube": {
+    "privacy": "public",
+    "category_id": "28",
+    "made_for_kids": false,
+    "upload_captions": true,
+    "set_thumbnail": true
+  }
+}
