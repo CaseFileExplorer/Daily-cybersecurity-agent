@@ -1,0 +1,29 @@
+{
+  "topic": "Bangladesh Bank heist",
+  "title": "How Hackers Stole $81 Million From a Central Bank",
+  "description": "In February 2016, thieves stole 81 million dollars from the central bank of Bangladesh without walking through its doors.\n\nThis episode explains, in plain words, how US prosecutors say it was done. The criminal charges mentioned are allegations, not a conviction.",
+  "tags": ["bangladesh bank heist", "swift", "bank hack", "phishing", "cybercrime"],
+  "hook_keywords": ["stolen", "bank", "million", "email"],
+  "thumbnail": {"top": "$81 MILLION", "highlight": "STARTED WITH EMAIL", "small": "Bangladesh, 2016"},
+  "scenes": [
+    {"kind": "stat", "heading": "Stolen", "big": "$81 million", "small": "from a central bank",
+     "narration": "81 million dollars, stolen from a country's central bank. No masks. No getaway car. Just computers."},
+    {"kind": "date", "heading": "The heist", "big": "02.2016", "small": "Bangladesh",
+     "narration": "It is February 2016. The target is Bangladesh Bank, the central bank of Bangladesh. It keeps money in an account at the Federal Reserve Bank of New York."},
+    {"kind": "headline", "heading": "The way in", "big": "It began with fake emails", "small": "Spear phishing",
+     "narration": "According to US prosecutors, it began with fake emails. This is called spear phishing. A message is written for one specific person, so it looks real. One wrong click can open the door."},
+    {"kind": "list", "heading": "How it worked", "items": ["Enter the bank's network", "Reach the payment computers", "Send fake transfer orders"],
+     "narration": "Prosecutors say the hackers entered the bank's network. Then they reached the computers linked to SWIFT, the system banks use to send each other payment messages. From there, they sent fake transfer orders to New York."},
+    {"kind": "contrast", "heading": "The trick", "left": "Orders looked real", "right": "Senders were thieves",
+     "narration": "The orders looked real, because they came through the bank's own system. But the senders were thieves. The money moved to accounts in other Asian countries."},
+    {"kind": "headline", "heading": "The accusation", "big": "US announces charges", "small": "September 2018",
+     "narration": "In September 2018, the United States announced charges against a North Korean programmer. Prosecutors say he was part of a government-backed team. These are accusations. They have not been proven in court."},
+    {"kind": "question", "big": "Would you spot a fake email written just for you?",
+     "narration": "A huge heist, and it started in an inbox. Would you spot a fake email written just for you?"}
+  ],
+  "sources": [
+    {"title": "US Department of Justice: North Korean Regime-Backed Programmer Charged With Conspiracy to Conduct Multiple Cyber Attacks and Intrusions", "url": "https://www.justice.gov/archives/opa/pr/north-korean-regime-backed-programmer-charged-conspiracy-conduct-multiple-cyber-attacks-and"},
+    {"title": "NPR: Feds Charge North Korean Cyber-Operative In Sony Hack, Ransomware Attack", "url": "https://www.npr.org/2018/09/06/645247376/feds-charge-north-korean-cyber-operative-in-sony-hack-ransomware-attack"},
+    {"title": "Radio Free Asia: US Sanctions North Korean Hacker For Sony, WannaCry Cyberattacks", "url": "https://rfa.org/english/news/korea/us-cyber-09062018151611.html"}
+  ]
+}

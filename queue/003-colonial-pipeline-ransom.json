@@ -1,0 +1,28 @@
+{
+  "topic": "Colonial Pipeline ransom",
+  "title": "The FBI Took Back a Bitcoin Ransom: The Colonial Pipeline Hack",
+  "description": "In May 2021, a ransomware attack disrupted the largest fuel pipeline operator in the United States. The company paid. Then investigators followed the money.\n\nThis is a simple look at how the attack affected drivers, and why Bitcoin was easier to trace than many people think.",
+  "tags": ["colonial pipeline", "darkside", "ransomware", "bitcoin", "fbi"],
+  "hook_keywords": ["ransom", "bitcoin", "FBI", "back"],
+  "thumbnail": {"top": "RANSOM PAID", "highlight": "FBI TOOK IT BACK", "small": "USA, 2021"},
+  "scenes": [
+    {"kind": "stat", "heading": "Taken back", "big": "$2.3 million", "small": "in bitcoin",
+     "narration": "Hackers collected a ransom in bitcoin. Weeks later, investigators took 2.3 million dollars of it back."},
+    {"kind": "date", "heading": "The attack", "big": "07.05.2021", "small": "United States",
+     "narration": "It starts on May 7th, 2021. Ransomware hits Colonial Pipeline, a company that moves fuel across the United States. Parts of its system go offline."},
+    {"kind": "stat", "heading": "Why it mattered", "big": "About 50%", "small": "of East Coast fuel",
+     "narration": "This was no small target. Colonial supplied about 50 percent of the fuel for the East Coast. Soon, there were fuel shortages in the region."},
+    {"kind": "headline", "heading": "The decision", "big": "The company pays", "small": "About 75 bitcoin",
+     "narration": "The attackers were part of a group known as DarkSide. The company paid them about 75 bitcoin, worth millions of dollars. It also reported the attack to the FBI."},
+    {"kind": "list", "heading": "Following the money", "items": ["Read the public ledger", "Track each transfer", "Unlock the address"],
+     "narration": "That report mattered. Every bitcoin payment is recorded on a public ledger, like a receipt anyone can read. Investigators read it and tracked each transfer to one address. The FBI had the private key, which works like a password. With a judge's approval, they unlocked the address."},
+    {"kind": "contrast", "heading": "The result", "left": "Most of the bitcoin recovered", "right": "Fuel supply already disrupted",
+     "narration": "In June, the Justice Department announced the result. Most of the bitcoin was recovered. But the fuel supply had already been disrupted."},
+    {"kind": "question", "big": "Should companies ever pay a ransom?",
+     "narration": "Paying can bring systems back. It can also fund the next attack. So, should companies ever pay a ransom?"}
+  ],
+  "sources": [
+    {"title": "US Department of Justice: Department of Justice Seizes $2.3 Million in Cryptocurrency Paid to the Ransomware Extortionists Darkside", "url": "https://www.justice.gov/archives/opa/pr/department-justice-seizes-23-million-cryptocurrency-paid-ransomware-extortionists-darkside"},
+    {"title": "Voice of America: report on the recovery of the Colonial Pipeline ransom", "url": "https://voanews.com/a/6206755.html"}
+  ]
+}

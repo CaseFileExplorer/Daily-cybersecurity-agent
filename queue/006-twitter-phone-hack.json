@@ -1,0 +1,28 @@
+{
+  "topic": "Twitter hack of 2020",
+  "title": "They Hacked Twitter With Phone Calls: The 2020 Bitcoin Scam",
+  "description": "In July 2020, some of the most famous accounts on Twitter posted the same kind of Bitcoin scam. The attackers did not need advanced malware. They used the phone.\n\nThis episode explains how a fake help desk call opened the door, and what it teaches the rest of us.",
+  "tags": ["twitter hack", "social engineering", "bitcoin scam", "phishing", "cybersecurity"],
+  "hook_keywords": ["phone", "hacked", "bitcoin", "Twitter"],
+  "thumbnail": {"top": "TWITTER HACKED", "highlight": "BY PHONE CALL", "small": "July 2020"},
+  "scenes": [
+    {"kind": "headline", "heading": "Twitter", "big": "Hacked by phone call", "small": "No malware needed",
+     "narration": "Bill Gates, Elon Musk and Apple all seem to promise the same thing. Send bitcoin, and get double back. It is a scam. And Twitter was hacked by phone call."},
+    {"kind": "date", "heading": "The first calls", "big": "14.07.2020", "small": "Twitter staff",
+     "narration": "On July 14th, 2020, hackers start calling Twitter employees. They pretend to be the company's IT help desk. They say they can fix a problem with remote access."},
+    {"kind": "list", "heading": "How it worked", "items": ["Pose as the help desk", "Send a fake login page", "Reach the internal tools"],
+     "narration": "The trick was simple. Pose as the help desk. Send the employee to a fake login page. Some employees typed in their passwords and approved the security prompt. Step by step, the hackers reached Twitter's internal tools."},
+    {"kind": "stat", "heading": "Accounts targeted", "big": "130 accounts", "small": "in about 24 hours",
+     "narration": "In about 24 hours, they targeted 130 accounts. Some had millions of followers. Dozens of them were taken over."},
+    {"kind": "stat", "heading": "Stolen", "big": "$118,000", "small": "in bitcoin",
+     "narration": "Victims lost about 118,000 dollars in bitcoin. It could have been worse. New York's financial regulator found that some crypto companies quickly blocked payments to the scammers."},
+    {"kind": "contrast", "heading": "The lesson", "left": "No malware", "right": "Just a convincing voice",
+     "narration": "The regulator's report found no malware and no secret backdoor. Just a convincing voice, and a fake page."},
+    {"kind": "question", "big": "Would you hang up on your own IT desk?",
+     "narration": "If someone calls and asks you to log in, hang up. Then call back on a number you trust. But be honest. Would you hang up on your own IT desk?"}
+  ],
+  "sources": [
+    {"title": "New York State Department of Financial Services: Twitter Investigation Report", "url": "https://www.dfs.ny.gov/Twitter_Report"},
+    {"title": "SecurityWeek: Twitter Hack: 24 Hours From Phishing Employees to Hijacking Accounts", "url": "https://www.securityweek.com/twitter-hack-24-hours-phishing-employees-hijacking-accounts/"}
+  ]
+}

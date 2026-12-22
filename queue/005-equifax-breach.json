@@ -1,0 +1,28 @@
+{
+  "topic": "Equifax data breach",
+  "title": "One Missed Update, 147 Million People: The Equifax Breach",
+  "description": "In 2017, attackers got into Equifax, one of the biggest credit reporting companies in the United States. About 147 million people were affected.\n\nThis episode explains how one missed software update and one expired certificate helped the attackers stay hidden.",
+  "tags": ["equifax", "data breach", "identity theft", "software update", "cybersecurity"],
+  "hook_keywords": ["million", "missed", "update", "names"],
+  "thumbnail": {"top": "147 MILLION", "highlight": "ONE MISSED UPDATE", "small": "Equifax, 2017"},
+  "scenes": [
+    {"kind": "stat", "heading": "People affected", "big": "147 million", "small": "one breach",
+     "narration": "About 147 million people had their data exposed in one breach. And the fix was already available."},
+    {"kind": "headline", "heading": "The target", "big": "A company that knows your finances", "small": "Equifax",
+     "narration": "The company was Equifax. It collects information about people's finances and turns it into credit reports. Banks can use those reports to decide who gets a loan."},
+    {"kind": "date", "heading": "The warning", "big": "03.2017", "small": "A known flaw",
+     "narration": "In March 2017, Equifax was warned about a serious flaw in software it used. Its security team ordered a fix. But the message went to an outdated list. The people who had to install it never got it."},
+    {"kind": "list", "heading": "What went wrong", "items": ["The update was missed", "A scan found nothing", "A security certificate had expired"],
+     "narration": "So the update was missed. Then a scan for the flaw found nothing. And a security certificate had expired, so a tool that checks network traffic was partly blind."},
+    {"kind": "stat", "heading": "Undetected", "big": "Over 2 months", "small": "May to July 2017",
+     "narration": "Attackers took data for over 2 months, from May to July. They reached names, birth dates and Social Security numbers. When the certificate was finally replaced, the strange traffic showed up."},
+    {"kind": "stat", "heading": "The settlement", "big": "$575 million", "small": "at least",
+     "narration": "In 2019, Equifax agreed to pay at least 575 million dollars in a settlement with US authorities."},
+    {"kind": "question", "big": "Who holds your data without you ever signing up?",
+     "narration": "Many of us never chose to give companies like this our details. So, who holds your data without you ever signing up?"}
+  ],
+  "sources": [
+    {"title": "US Government Accountability Office: Actions Taken by Equifax and Federal Agencies in Response to the 2017 Breach", "url": "https://www.gao.gov/assets/700/694347.pdf"},
+    {"title": "US Federal Trade Commission: Equifax to Pay $575 Million as Part of Settlement", "url": "https://www.ftc.gov/node/298205"}
+  ]
+}

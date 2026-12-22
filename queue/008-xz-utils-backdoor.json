@@ -1,0 +1,28 @@
+{
+  "topic": "XZ Utils backdoor",
+  "title": "Half a Second Exposed a Secret Backdoor in Linux Software",
+  "description": "In March 2024, an engineer noticed that logins on a test system were slightly slow. He looked closer and found a hidden backdoor in a widely used piece of free software.\n\nThis episode explains what the XZ Utils backdoor was, how it got there, and why it was caught just in time.",
+  "tags": ["xz utils", "linux backdoor", "open source", "supply chain attack", "cybersecurity"],
+  "hook_keywords": ["half", "second", "secret", "backdoor"],
+  "thumbnail": {"top": "0.5 SECONDS", "highlight": "SECRET BACKDOOR FOUND", "small": "March 2024"},
+  "scenes": [
+    {"kind": "stat", "heading": "The clue", "big": "0.5 seconds", "small": "one slow login",
+     "narration": "A login takes half a second too long. That tiny delay exposes a secret backdoor in software used around the world."},
+    {"kind": "date", "heading": "The warning", "big": "29.03.2024", "small": "A public mailing list",
+     "narration": "On March 29th, 2024, a Microsoft engineer named Andres Freund posts a warning on a public mailing list. He was testing a system when he noticed the slow logins. Most people would ignore that. He kept digging."},
+    {"kind": "headline", "heading": "What he found", "big": "A backdoor in XZ Utils", "small": "Free software",
+     "narration": "He found a backdoor in XZ Utils. It is a small, free tool that makes files smaller. Many Linux systems include it, and Linux runs a huge number of servers."},
+    {"kind": "list", "heading": "How it got there", "items": ["Join the project", "Earn trust for years", "Hide the bad code"],
+     "narration": "How did it get there? An account using the name Jia Tan joined the project. It helped out and earned trust for years. Then, in February 2024, bad code was hidden in a new version. Who was really behind that account has not been publicly established."},
+    {"kind": "contrast", "heading": "The danger", "left": "Looked like normal software", "right": "Built to let attackers in",
+     "narration": "It looked like normal software. But it was built to let the attackers in, and run commands on other people's machines."},
+    {"kind": "headline", "heading": "The result", "big": "Caught in time", "small": "Mostly test versions",
+     "narration": "It was caught in time. The bad code had mostly reached early test versions of Linux, not the stable ones most servers use."},
+    {"kind": "question", "big": "Would you have ignored half a second?",
+     "narration": "One curious person made the difference. Would you have ignored half a second?"}
+  ],
+  "sources": [
+    {"title": "CSO Online: Dangerous XZ Utils backdoor was the result of years-long supply chain compromise effort", "url": "https://www.csoonline.com/article/2077692/dangerous-xz-utils-backdoor-was-the-result-of-years-long-supply-chain-compromise-effort.html/amp/"},
+    {"title": "Elastic Security Labs: 500ms to midnight: XZ / liblzma backdoor", "url": "https://www.elastic.co/security-labs/threat-command/500ms-to-midnight"}
+  ]
+}

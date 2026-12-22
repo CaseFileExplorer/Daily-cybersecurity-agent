@@ -1,0 +1,28 @@
+{
+  "topic": "WannaCry and the NHS",
+  "title": "The Ransomware That Hit England's Hospitals: WannaCry Explained",
+  "description": "In May 2017, ransomware called WannaCry spread around the world and disrupted hospitals across England.\n\nThis is the simple version of what happened: how old, unpatched computers let it in, what it cost patients, and how one researcher helped stop it.",
+  "tags": ["wannacry", "ransomware", "nhs", "cybersecurity", "cyber attack explained"],
+  "hook_keywords": ["hospitals", "locked", "patients", "ransom"],
+  "thumbnail": {"top": "HOSPITALS", "highlight": "LOCKED BY RANSOMWARE", "small": "England, May 2017"},
+  "scenes": [
+    {"kind": "headline", "heading": "England", "big": "Hospitals turn patients away", "small": "May 2017",
+     "narration": "Hospitals are sending emergency patients somewhere else. The reason is not a fire or a flood. Their computers are locked, and a message is demanding a ransom."},
+    {"kind": "date", "heading": "The attack begins", "big": "12.05.2017", "small": "Worldwide",
+     "narration": "It is May 12th, 2017. Ransomware called WannaCry is spreading around the world. Ransomware locks your files, then asks for money to unlock them."},
+    {"kind": "stat", "heading": "Hospital trusts affected", "big": "81 of 236", "small": "in England",
+     "narration": "In England, at least 81 of 236 hospital trusts were affected. Nearly 600 doctors' practices were infected too. Health officials later estimated that more than 19,000 appointments were cancelled."},
+    {"kind": "list", "heading": "How it got in", "items": ["Old or unpatched Windows", "Warnings sent in March and April", "Updates still missing"],
+     "narration": "How did it get in? The infected organisations were running old or unpatched versions of Windows. Warnings to install the fix had gone out in March and April. But on many machines, the updates were still missing."},
+    {"kind": "headline", "heading": "The turning point", "big": "A researcher finds the kill switch", "small": "Same evening",
+     "narration": "That same evening, a security researcher activated a kill switch hidden in the code. WannaCry stopped locking new devices."},
+    {"kind": "contrast", "heading": "The result", "left": "No NHS ransom paid", "right": "Thousands of visits cancelled",
+     "narration": "Officials say no NHS organisation paid the ransom, and they believe no patient data was stolen. But thousands of visits were cancelled. Investigators said basic security could have prevented it."},
+    {"kind": "question", "big": "Which update have you been putting off?",
+     "narration": "So here is a question for you. Which update have you been putting off?"}
+  ],
+  "sources": [
+    {"title": "National Audit Office: Investigation: WannaCry cyber attack and the NHS", "url": "https://www.nao.org.uk/reports/investigation-wannacry-cyber-attack-and-the-nhs/"},
+    {"title": "Digital Health: NHS could have fended off Wannacry disruption says NAO report", "url": "https://www.digitalhealth.net/2017/10/62700/"}
+  ]
+}

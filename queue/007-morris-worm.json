@@ -1,0 +1,28 @@
+{
+  "topic": "The Morris Worm",
+  "title": "The Student Whose Experiment Hit 10% of the Internet",
+  "description": "In November 1988, a program written by a graduate student spread across the early internet and slowed thousands of computers.\n\nThis is the story of the Morris Worm: an experiment that got out of control, led to a historic conviction, and changed how we respond to cyber attacks.",
+  "tags": ["morris worm", "internet history", "computer worm", "first cyber attack", "cybersecurity"],
+  "hook_keywords": ["internet", "student", "program", "worm"],
+  "thumbnail": {"top": "1988", "highlight": "STUDENT HITS INTERNET", "small": "Cornell University"},
+  "scenes": [
+    {"kind": "stat", "heading": "The internet, 1988", "big": "10%", "small": "hit in 24 hours",
+     "narration": "One student's program hit about 10 percent of the entire internet. It took just 24 hours."},
+    {"kind": "date", "heading": "Released", "big": "02.11.1988", "small": "United States",
+     "narration": "It is November 2nd, 1988. There is no World Wide Web yet. Only about 60,000 computers are online, mostly in universities, research centres and government."},
+    {"kind": "headline", "heading": "What it was", "big": "A program that copies itself", "small": "A worm",
+     "narration": "That evening, someone releases a worm. A worm is a program that copies itself from one computer to the next. Nobody has to click on anything. This one uses flaws in common software, including email."},
+    {"kind": "stat", "heading": "Computers hit", "big": "6,000 computers", "small": "estimated",
+     "narration": "Within a day, an estimated 6,000 computers are hit. Harvard, Stanford and NASA are among the victims."},
+    {"kind": "contrast", "heading": "The damage", "left": "No files destroyed", "right": "Email delayed for days",
+     "narration": "No files were destroyed. But machines slowed to a crawl, and email was delayed for days. Some places disconnected for up to a week."},
+    {"kind": "headline", "heading": "The verdict", "big": "A historic conviction", "small": "1990",
+     "narration": "The author was Robert Tappan Morris, a student at Cornell University. He said he never meant it to spread like that. In 1990, a jury found him guilty. It was the first conviction under a new US computer crime law. He got probation, a fine and community service, but no prison. He later taught at MIT."},
+    {"kind": "question", "big": "Does it matter if the harm was an accident?",
+     "narration": "Days after the attack, the first computer emergency response team was created. So what do you think? Does it matter if the harm was an accident?"}
+  ],
+  "sources": [
+    {"title": "FBI: The Morris Worm: 30 Years Since First Major Attack on the Internet", "url": "https://www.fbi.gov/news/stories/morris-worm-30-years-since-first-major-attack-on-internet-110218"},
+    {"title": "Cornellians (Cornell University alumni): article on the Morris Worm", "url": "https://alumni.cornell.edu/cornellians/morris-worm/"}
+  ]
+}
