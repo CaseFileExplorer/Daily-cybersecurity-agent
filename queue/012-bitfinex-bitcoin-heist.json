@@ -1,0 +1,28 @@
+{
+  "topic": "Bitfinex bitcoin heist",
+  "title": "He Stole 119,754 Bitcoin. Then He Had to Hide It.",
+  "description": "In 2016, a hacker took 119,754 bitcoin from the exchange Bitfinex. It was worth about 71 million dollars. By the time police seized most of it, it was worth billions.\n\nThis episode explains why stealing bitcoin was the easy part, and spending it was not.",
+  "tags": ["bitfinex hack", "bitcoin heist", "money laundering", "crypto crime", "cybersecurity"],
+  "hook_keywords": ["bitcoin", "stole", "hide", "billion"],
+  "thumbnail": {"top": "119,754 BITCOIN", "highlight": "STOLEN THEN SEIZED", "small": "2016 to 2022"},
+  "scenes": [
+    {"kind": "stat", "heading": "Stolen", "big": "119,754 bitcoin", "small": "from one exchange",
+     "narration": "A hacker stole 119,754 bitcoin. Then he spent years trying to hide it."},
+    {"kind": "date", "heading": "The hack", "big": "2016", "small": "Bitfinex",
+     "narration": "It is 2016. A man breaks into the network of Bitfinex, a cryptocurrency exchange. He approves more than 2,000 fake transfers to his own wallet. Then he deletes records that could give him away."},
+    {"kind": "contrast", "heading": "The value", "left": "2016: $71 million", "right": "2022: over $3.6 billion",
+     "narration": "In 2016, the stolen bitcoin was worth about 71 million dollars. But the price kept climbing. By 2022, just the part police recovered was worth over 3.6 billion."},
+    {"kind": "list", "heading": "Hiding the money", "items": ["Fake identities", "Swapping between coins", "Buying gold coins"],
+     "narration": "There was one big problem. Bitcoin transfers are public, so anyone can watch the money move. He and his wife used fake identities. They swapped between different coins. They even bought gold coins."},
+    {"kind": "stat", "heading": "Seized", "big": "94,000 bitcoin", "small": "February 2022",
+     "narration": "It was not enough. Investigators followed the trail and searched the couple's online accounts. Inside, they found the keys to the wallet. In February 2022, they seized more than 94,000 bitcoin."},
+    {"kind": "headline", "heading": "The sentence", "big": "Five years in prison", "small": "November 2024",
+     "narration": "Both pleaded guilty to a money laundering conspiracy. In November 2024, the hacker was sentenced to five years in prison."},
+    {"kind": "question", "big": "Is stolen bitcoin worth anything if everyone is watching?",
+     "narration": "Many people think bitcoin is invisible. This case shows the opposite. So, is stolen bitcoin worth anything if everyone is watching?"}
+  ],
+  "sources": [
+    {"title": "US Department of Justice: Bitfinex Hacker Sentenced in Money Laundering Conspiracy Involving Billions in Stolen Cryptocurrency", "url": "https://www.justice.gov/archives/opa/pr/bitfinex-hacker-sentenced-money-laundering-conspiracy-involving-billions-stolen"},
+    {"title": "NBC News: report on the arrests and seizure in the Bitfinex case", "url": "https://www.nbcnews.com/politics/justice-department/two-arrested-allegedly-trying-launder-billions-stolen-bitcoin-rcna15352"}
+  ]
+}

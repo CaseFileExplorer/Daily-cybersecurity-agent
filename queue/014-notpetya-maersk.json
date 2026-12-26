@@ -1,0 +1,30 @@
+{
+  "topic": "NotPetya and Maersk",
+  "title": "NotPetya: The Fake Ransomware That Crippled a Shipping Giant",
+  "description": "In June 2017, malware spread from Ukraine to companies around the world. It looked like ransomware, but its real purpose was to cause disruption.\n\nThis episode follows one of its best-known victims, the shipping company Maersk, which had to rebuild its computer systems in 10 days.",
+  "tags": ["notpetya", "maersk", "malware", "supply chain attack", "cybersecurity"],
+  "hook_keywords": ["computers", "shipping", "days", "rebuild"],
+  "thumbnail": {"top": "10 DAYS", "highlight": "REBUILD EVERYTHING", "small": "Maersk, 2017"},
+  "scenes": [
+    {"kind": "stat", "heading": "To rebuild", "big": "45,000 computers", "small": "in 10 days",
+     "narration": "A shipping giant has to rebuild 45,000 computers in 10 days. And it was not even the main target."},
+    {"kind": "date", "heading": "The attack", "big": "27.06.2017", "small": "It starts in Ukraine",
+     "narration": "It is June 27th, 2017. Malware later known as NotPetya hits Ukraine. Banks, energy companies and government offices are the main targets."},
+    {"kind": "headline", "heading": "The way in", "big": "Hidden in a software update", "small": "Ukrainian tax software",
+     "narration": "It was hidden in a software update. Many companies in Ukraine used the same tax program. Attackers got into its update system, so a normal update delivered the malware. Then it jumped from computer to computer, far beyond Ukraine."},
+    {"kind": "contrast", "heading": "The disguise", "left": "Looked like ransomware", "right": "Built to disrupt",
+     "narration": "It looked like ransomware, the kind that asks for money. But experts say it was built to disrupt and destroy, not to make a profit."},
+    {"kind": "list", "heading": "Inside Maersk", "items": ["Systems shut down", "Ports congested", "Work done by hand"],
+     "narration": "At Maersk, one of the world's biggest shipping companies, systems were shut down. Some ports became congested. For days, staff did most of the work by hand."},
+    {"kind": "stat", "heading": "Cost to Maersk", "big": "Up to $300 million", "small": "one company",
+     "narration": "The attack cost Maersk up to 300 million dollars. Britain and the United States blame Russia's military. In 2020, US prosecutors charged six Russian officers. Those charges have not been proven in court."},
+    {"kind": "question", "big": "Which software do you trust without thinking?",
+     "narration": "You should still install your updates. They stop far more attacks than they cause. But this one came from a trusted program. So, which software do you trust without thinking?"}
+  ],
+  "sources": [
+    {"title": "US Department of Justice: release on six Russian GRU officers charged over destructive malware", "url": "https://www.justice.gov/archives/opa/pr/six-russian-gru-officers-charged-connection-worldwide-deployment-destructive-malware-and"},
+    {"title": "UK Government: Foreign Office Minister condemns Russia for NotPetya attacks", "url": "https://www.gov.uk/government/news/foreign-office-minister-condemns-russia-for-notpetya-attacks"},
+    {"title": "Computer Weekly: NotPetya attack cost up to $300m, says Maersk", "url": "https://www.computerweekly.com/news/450424559/NotPetya-attack-cost-up-to-300m-says-Maersk"},
+    {"title": "Supply Chain Dive: report on Maersk's recovery from the malware attack", "url": "https://www.supplychaindive.com/news/ocean-shipping-maersk-herculean-resilience-malware-devastation-nyetya-infrastructure/518494"}
+  ]
+}

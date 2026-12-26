@@ -1,0 +1,28 @@
+{
+  "topic": "Yahoo data breaches",
+  "title": "3 Billion Accounts: The Yahoo Breach Users Heard About Years Later",
+  "description": "Yahoo was hit by two huge attacks, in 2013 and 2014. Together, they affected all 3 billion accounts on its service.\n\nThis episode looks at what was taken, how long it took for the public to find out, and what the silence cost.",
+  "tags": ["yahoo breach", "data breach", "password security", "sec fine", "cybersecurity"],
+  "hook_keywords": ["billion", "every", "account", "years"],
+  "thumbnail": {"top": "3 BILLION", "highlight": "EVERY YAHOO ACCOUNT", "small": "2013 and 2014"},
+  "scenes": [
+    {"kind": "stat", "heading": "Accounts affected", "big": "3 billion", "small": "every Yahoo account",
+     "narration": "3 billion accounts. That was every single account on Yahoo. And it took years for people to hear the full story."},
+    {"kind": "headline", "heading": "What happened", "big": "Two separate attacks", "small": "2013 and 2014",
+     "narration": "There were two separate attacks, one in 2013 and another in 2014. The 2014 attack was blamed on Russian hackers. Put together, the two attacks touched every account the company had."},
+    {"kind": "list", "heading": "Taken in 2014", "items": ["Names and email addresses", "Phone numbers and birth dates", "Scrambled passwords", "Security questions"],
+     "narration": "In the 2014 attack, thieves took user names and email addresses, phone numbers and birth dates. They also took scrambled passwords, and answers to security questions. Things like your first pet are hard to change."},
+    {"kind": "contrast", "heading": "The silence", "left": "Yahoo's team: knew in days", "right": "The public: told in 2016",
+     "narration": "According to US regulators, Yahoo's security team knew about the 2014 theft within days. Senior managers were told too. But the public only heard about it in 2016."},
+    {"kind": "stat", "heading": "The discount", "big": "$350 million", "small": "off the sale price",
+     "narration": "By then, Yahoo was selling its main business to Verizon. After the news came out, the price dropped by 350 million dollars."},
+    {"kind": "stat", "heading": "The penalty", "big": "$35 million", "small": "April 2018",
+     "narration": "In April 2018, the company agreed to pay a 35 million dollar penalty for not telling investors. It did not admit or deny the findings."},
+    {"kind": "question", "big": "How fast should a company have to tell you?",
+     "narration": "If you still use an old password from those days, change it today. And tell me this. When your data is stolen, how fast should a company have to tell you?"}
+  ],
+  "sources": [
+    {"title": "US Securities and Exchange Commission: Altaba, Formerly Known as Yahoo!, Charged With Failing to Disclose Massive Cybersecurity Breach; Agrees To Pay $35 Million", "url": "https://www.sec.gov/news/press-release/2018-71"},
+    {"title": "CBS News: Company Paying $35 Million To Settle SEC Charges Over 2014 Yahoo Hack", "url": "https://www.cbsnews.com/sacramento/news/sec-fine-2014-yahoo-hack"}
+  ]
+}

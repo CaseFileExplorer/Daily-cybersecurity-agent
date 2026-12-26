@@ -1,0 +1,28 @@
+{
+  "topic": "SEC X account SIM swap",
+  "title": "A Fake ID, a Phone Shop, and a Post That Moved Bitcoin",
+  "description": "In January 2024, a false post appeared on the official X account of the US financial regulator, the SEC. The price of bitcoin jumped, then fell.\n\nThis episode explains the SIM swap behind it, and how to protect your own accounts.",
+  "tags": ["sim swap", "sec hack", "bitcoin", "two factor authentication", "cybersecurity"],
+  "hook_keywords": ["post", "bitcoin", "fake", "phone"],
+  "thumbnail": {"top": "ONE FAKE POST", "highlight": "BITCOIN JUMPED", "small": "January 2024"},
+  "scenes": [
+    {"kind": "stat", "heading": "Bitcoin price", "big": "Up $1,000", "small": "after one fake post",
+     "narration": "One fake post sends the price of bitcoin up more than 1,000 dollars. It came from a real government account."},
+    {"kind": "date", "heading": "The post", "big": "09.01.2024", "small": "The SEC's X account",
+     "narration": "It is January 9th, 2024. The account belongs to the SEC, the agency that regulates financial markets in the United States. The post claims it has approved new bitcoin investment funds. That day, it was not true."},
+    {"kind": "headline", "heading": "The method", "big": "It was a SIM swap", "small": "Your number, their phone",
+     "narration": "How did they get in? It was a SIM swap. That is when a criminal gets your phone number moved to their own SIM card. Then your calls and text messages go to them."},
+    {"kind": "list", "heading": "How it worked", "items": ["Print a fake ID", "Get a new SIM card", "Receive the reset code"],
+     "narration": "A man in Alabama printed a fake ID and walked into a phone shop. He pretended to be the person whose number was linked to the account. He got a new SIM card, received the reset code, and passed it on. Someone else wrote the post."},
+    {"kind": "contrast", "heading": "The market", "left": "Up over $1,000", "right": "Then down over $2,000",
+     "narration": "Bitcoin went up over 1,000 dollars. Then the SEC took back its account and said the post was false. The price went down over 2,000."},
+    {"kind": "stat", "heading": "The sentence", "big": "14 months", "small": "in prison",
+     "narration": "The man had been paid about 50,000 dollars. He pleaded guilty, and in May 2025 he was sentenced to 14 months in prison."},
+    {"kind": "question", "big": "Which accounts still depend on your phone number?",
+     "narration": "An authenticator app is safer than text messages, because it does not depend on your SIM card. So check today. Which accounts still depend on your phone number?"}
+  ],
+  "sources": [
+    {"title": "US Attorney's Office, District of Columbia: Alabama Man Sentenced in Hack of SEC X Account that Spiked the Value of Bitcoin", "url": "https://www.justice.gov/usao-dc/pr/alabama-man-sentenced-hack-sec-x-account-spiked-value-bitcoin"},
+    {"title": "CNBC via NBC Los Angeles: Alabama man sentenced to 14 months in prison for role in SEC bitcoin announcement hack", "url": "https://www.nbclosangeles.com/news/business/money-report/alabama-man-sentenced-to-14-months-in-prison-for-role-in-sec-bitcoin-announcement-hack/3703097/?amp=1"}
+  ]
+}

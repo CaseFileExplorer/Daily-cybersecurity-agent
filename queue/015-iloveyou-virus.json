@@ -1,0 +1,28 @@
+{
+  "topic": "The ILOVEYOU virus",
+  "title": "ILOVEYOU: The Love Letter That Broke Email in 2000",
+  "description": "In May 2000, an email that looked like a love letter spread around the world in hours. It reached governments, newsrooms and big companies.\n\nThis episode explains why so many people opened it, what it did, and why nobody was convicted in the Philippines, where it was traced.",
+  "tags": ["iloveyou virus", "love bug", "computer virus history", "email security", "cybersecurity"],
+  "hook_keywords": ["love", "letter", "email", "world"],
+  "thumbnail": {"top": "I LOVE YOU", "highlight": "DO NOT OPEN", "small": "May 2000"},
+  "scenes": [
+    {"kind": "headline", "heading": "New message", "big": "A love letter for you", "small": "From someone you know",
+     "narration": "You get an email from someone you know. Attached is a love letter for you. You open it. And you have just helped to break email around the world."},
+    {"kind": "date", "heading": "The outbreak", "big": "04.05.2000", "small": "First reports in Asia",
+     "narration": "It is May 4th, 2000. The first reports come from Asia. Then the message moves west, as people arrive at work and check their email."},
+    {"kind": "list", "heading": "How it worked", "items": ["Open the attachment", "Damage your files", "Email all your contacts"],
+     "narration": "The attachment was not a letter. It was a small program. Open the attachment, and it damaged your files, including pictures and music. Then it sent itself by email to all your contacts. To them, it looked like a message from you."},
+    {"kind": "stat", "heading": "Reported by 6 p.m.", "big": "420,000 machines", "small": "on day one",
+     "narration": "By 6 p.m. that day, one security centre had received reports involving more than 420,000 machines. NASA, Ford and the British Parliament were among those hit."},
+    {"kind": "headline", "heading": "The investigation", "big": "The trail leads to Manila", "small": "The Philippines",
+     "narration": "The trail led to an apartment in Manila, in the Philippines. A former computer student said he may have released it by accident. He would not say if he wrote it."},
+    {"kind": "contrast", "heading": "The law", "left": "A worldwide outbreak", "right": "No law against hacking",
+     "narration": "But there was a problem. It was a worldwide outbreak, and the country had no law against hacking at the time. A new law came in June, too late to apply. In August, all charges were dropped."},
+    {"kind": "question", "big": "Would you still open it today?",
+     "narration": "The trick was not technical. It was curiosity. So be honest. If that message came from a friend, would you still open it today?"}
+  ],
+  "sources": [
+    {"title": "US General Accounting Office: \"ILOVEYOU\" Computer Virus Highlights Need for Improved Alert and Coordination Capabilities", "url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-T-AIMD-00-181/html/GAOREPORTS-T-AIMD-00-181.htm"},
+    {"title": "CBS News: report on the Love Bug suspect and the dropped charges", "url": "https://www.cbsnews.com/news/love-bug-suspect-off-the-hook"}
+  ]
+}

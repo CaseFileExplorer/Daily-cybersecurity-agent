@@ -1,0 +1,28 @@
+{
+  "topic": "Bybit crypto heist",
+  "title": "The $1.5 Billion Click: How Bybit Was Robbed",
+  "description": "In February 2025, about 1.5 billion dollars in cryptocurrency was stolen from the exchange Bybit. Its own staff approved the transfer, because their screens showed them something false.\n\nThis episode explains the trick in plain words, and what happened to the money next.",
+  "tags": ["bybit hack", "crypto heist", "ethereum", "north korea hackers", "cybersecurity"],
+  "hook_keywords": ["billion", "approved", "stolen", "screen"],
+  "thumbnail": {"top": "$1.5 BILLION", "highlight": "THE SCREEN LIED", "small": "February 2025"},
+  "scenes": [
+    {"kind": "stat", "heading": "Stolen", "big": "$1.5 billion", "small": "in one transfer",
+     "narration": "About 1.5 billion dollars, stolen in one transfer. And the company's own staff approved it."},
+    {"kind": "date", "heading": "The heist", "big": "21.02.2025", "small": "Bybit",
+     "narration": "It is February 21st, 2025. Bybit is a large cryptocurrency exchange, a place where people buy, sell and store digital money. That day, staff are moving funds out of offline storage. It is a routine job."},
+    {"kind": "headline", "heading": "The safety check", "big": "Several people must approve", "small": "A shared wallet tool",
+     "narration": "There is a safety check. Several people must approve each transfer, using a wallet tool made by another company. So the attackers did not start with Bybit. They started with that other company."},
+    {"kind": "list", "heading": "How it worked", "items": ["Trick a developer", "Change the wallet tool", "Wait for a big transfer"],
+     "narration": "First, they tricked a developer there and took over his computer. Then they secretly changed the wallet tool. After that, they only had to wait for a big transfer."},
+    {"kind": "contrast", "heading": "The trick", "left": "Screen: correct address", "right": "Reality: hackers' address",
+     "narration": "On the screen, staff saw the correct address. In reality, the money was going to the hackers' address. Everything looked normal, so they approved it."},
+    {"kind": "headline", "heading": "The accusation", "big": "FBI blames North Korea", "small": "Five days later",
+     "narration": "Five days later, the FBI publicly blamed North Korea. It said the thieves were already swapping the money into other coins, and spreading it across thousands of addresses. Researchers call it the largest crypto theft on record at that time."},
+    {"kind": "question", "big": "How do you check what your screen tells you?",
+     "narration": "Every person followed the process. The screen was the weak point. So, how do you check what your screen tells you?"}
+  ],
+  "sources": [
+    {"title": "FBI Internet Crime Complaint Center: North Korea Responsible for $1.5 Billion Bybit Hack", "url": "https://ic3.gov/PSA/2025/PSA250226"},
+    {"title": "Wilson Center: The Bybit Heist: What Happened & What Now?", "url": "https://wilsoncenter.org/article/bybit-heist-what-happened-what-now"}
+  ]
+}

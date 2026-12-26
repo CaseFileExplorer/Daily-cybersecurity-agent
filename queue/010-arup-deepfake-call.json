@@ -1,0 +1,28 @@
+{
+  "topic": "Arup deepfake video call",
+  "title": "Everyone on the Video Call Was Fake: The $25 Million Deepfake Scam",
+  "description": "A finance worker in Hong Kong joined a video call with his boss and his colleagues. According to police, none of them were real. The company lost about 25 million dollars.\n\nThis episode explains how the Arup deepfake scam worked, and one simple habit that can stop the next one.",
+  "tags": ["deepfake", "arup", "ai scam", "video call scam", "cybersecurity"],
+  "hook_keywords": ["fake", "video", "call", "million"],
+  "thumbnail": {"top": "ALL FAKE", "highlight": "$25 MILLION CALL", "small": "Hong Kong, 2024"},
+  "scenes": [
+    {"kind": "headline", "heading": "Hong Kong", "big": "Everyone else on the call was fake", "small": "A video meeting",
+     "narration": "A finance worker joins a video call with his boss and several colleagues. He knows their faces. He knows their voices. But everyone else on the call was fake."},
+    {"kind": "date", "heading": "Reported to police", "big": "01.2024", "small": "Arup, Hong Kong office",
+     "narration": "The company was Arup, the British engineering firm behind the Sydney Opera House. It reported the fraud to Hong Kong police in January 2024."},
+    {"kind": "headline", "heading": "The first message", "big": "A secret transaction", "small": "From the \"finance chief\"",
+     "narration": "It began with a message that seemed to come from the company's finance chief in Britain. It asked for help with a secret transaction. The worker was suspicious. He thought it could be a scam. And he was right."},
+    {"kind": "list", "heading": "What changed his mind", "items": ["A video call", "Familiar faces", "Familiar voices"],
+     "narration": "Then came the video call. He saw familiar faces, and heard familiar voices. But they were deepfakes, meaning video and sound created or altered with artificial intelligence. His doubts disappeared."},
+    {"kind": "stat", "heading": "Sent to the scammers", "big": "$25 million", "small": "to five bank accounts",
+     "narration": "He sent about 25 million dollars to five bank accounts. The fraud came to light when he checked with head office."},
+    {"kind": "contrast", "heading": "What was hacked?", "left": "Not the computers", "right": "A person's trust",
+     "narration": "Arup said none of its internal systems were compromised. So the target was not the computers. It was a person's trust."},
+    {"kind": "question", "big": "What would you ask to prove it is really them?",
+     "narration": "One habit helps. Before you send money, call the person back on a number you already know. And next time a familiar face asks for something urgent, what would you ask to prove it is really them?"}
+  ],
+  "sources": [
+    {"title": "CNN Business via AOL: British engineering giant Arup revealed as $25 million deepfake scam victim", "url": "https://www.aol.com/british-engineering-giant-arup-revealed-030558591.html"},
+    {"title": "CFO Dive: report on the Arup deepfake CFO scam", "url": "https://www.cfodive.com/news/scammers-siphon-25m-engineering-firm-arup-via-ai-deepfake-cfo/716501/"}
+  ]
+}
