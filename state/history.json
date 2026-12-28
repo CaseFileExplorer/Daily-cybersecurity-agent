@@ -40,5 +40,11 @@
     "topic": "The Morris Worm",
     "title": "The Student Whose Experiment Hit 10% of the Internet",
     "video_id": "8AtOpjoFp9Q"
+  },
+  {
+    "date": "2026-12-28",
+    "topic": "XZ Utils backdoor",
+    "title": "Half a Second Exposed a Secret Backdoor in Linux Software",
+    "video_id": "7KIOpBva-kE"
   }
 ]
